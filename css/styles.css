@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.table-container,
+.table-responsive {
+  margin-top: 20px;
+}
+
+.btn-block {
+  margin-top: 15px;
+}
+
+.autocomplete-suggestions {
+  border: 1px solid #ddd;
+  max-height: 150px;
+  overflow-y: auto;
+  position: absolute;
+  background: #fff;
+  z-index: 1000;
+}
+
+.autocomplete-suggestion {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.autocomplete-suggestion:hover {
+  background: #eee;
+}
